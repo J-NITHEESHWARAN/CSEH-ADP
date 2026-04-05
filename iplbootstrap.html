@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>IPL Player Registration</title>
+
+<!-- Bootstrap CSS -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+body{
+background-color:#f4a9a9;
+}
+
+.form-box{
+background:white;
+padding:30px;
+border-radius:10px;
+box-shadow:0 0 10px rgba(0,0,0,0.2);
+}
+
+.header{
+background:#34c6c3;
+padding:20px;
+border-radius:10px 10px 0 0;
+color:white;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.header img{
+height:70px;
+border-radius:10px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container mt-5">
+
+<div class="form-box">
+
+<div class="header">
+<img src="ipl.jpg">
+<h3>IPL Player Registration</h3>
+<img src="ipl.jpg">
+</div>
+
+<form class="mt-4">
+
+<div class="row mb-3">
+<div class="col-md-6">
+<label class="form-label">Full Name</label>
+<input type="text" class="form-control" placeholder="Virat Kohli">
+</div>
+
+<div class="col-md-3">
+<label class="form-label">Age</label>
+<input type="number" class="form-control">
+</div>
+
+<div class="col-md-3">
+<label class="form-label">Date of Birth</label>
+<input type="date" class="form-control">
+</div>
+</div>
+
+<div class="row mb-3">
+<div class="col-md-6">
+<label class="form-label">Email</label>
+<input type="email" class="form-control">
+</div>
+
+<div class="col-md-6">
+<label class="form-label">Contact Number</label>
+<input type="text" class="form-control">
+</div>
+</div>
+
+<div class="row mb-3">
+<div class="col-md-6">
+<label class="form-label">City</label>
+<input type="text" class="form-control">
+</div>
+
+<div class="col-md-6">
+<label class="form-label">Team</label>
+<select class="form-select">
+<option>Chennai Super Kings</option>
+<option>Mumbai Indians</option>
+<option>Royal Challengers Bangalore</option>
+<option>Kolkata Knight Riders</option>
+</select>
+</div>
+</div>
+
+<div class="row mb-3">
+<div class="col-md-4">
+<label class="form-label">Player Role</label>
+<select class="form-select">
+<option>Batsman</option>
+<option>Bowler</option>
+<option>All Rounder</option>
+<option>Wicket Keeper</option>
+</select>
+</div>
+
+<div class="col-md-4">
+<label class="form-label">Batting Type</label>
+<select class="form-select">
+<option>Right Handed</option>
+<option>Left Handed</option>
+</select>
+</div>
+
+<div class="col-md-4">
+<label class="form-label">Bowling Style</label>
+<select class="form-select">
+<option>Right Arm</option>
+<option>Left Arm</option>
+</select>
+</div>
+</div>
+
+<div class="mb-3">
+<label class="form-label">Player Bio</label>
+<textarea class="form-control" rows="3"></textarea>
+</div>
+
+<div class="text-center">
+<button class="btn btn-success px-5">Submit</button>
+</div>
+
+</form>
+
+</div>
+</div>
+
+</body>
+</html>
